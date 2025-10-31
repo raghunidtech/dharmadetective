@@ -1,0 +1,1315 @@
+{
+  "locations": [
+    {
+      "id": "haridwar",
+      "name": "Haridwar, Uttarakhand",
+      "description": "The 'Gateway to God,' where the sacred Ganges river enters the plains. The air is thick with the sound of bells from Har Ki Pauri.",
+      "image": "haridwar.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He was asking about the 'Lord of the Universe' who rides a grand chariot. He seeks the eastern coast.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a lot of sand-art and kept talking about the famous Jagannath Temple.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the great temple where the Lord is served with his brother and sister.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Pujari",
+          "text": "He mentioned he was following the path of the Pandavas, seeking the 'younger' of the two great river sources.",
+          "leads_to": "yamunotri"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a map of the Chota Char Dham, but seemed to ignore Badrinath and Kedarnath, focusing on the rivers.",
+          "leads_to": "yamunotri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the origin of the river whose father is the Sun and whose brother is Yama.",
+          "leads_to": "yamunotri"
+        },
+        {
+          "source": "Pujari",
+          "text": "He was at Har Ki Pauri, and spoke of visiting all Seven Sacred Cities. He said he was going to 'Shiva's City' next.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Market",
+          "text": "He was comparing silk shawls, and said he needed one for the Kashi Vishwanath temple.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the city of eternal light, the third of the Sapta Puri, where one finds liberation.",
+          "leads_to": "varanasi"
+        }
+      ]
+    },
+    {
+      "id": "puri",
+      "name": "Puri, Odisha",
+      "description": "Home of the Jagannath Temple, one of the Char Dham. The grand Rath Yatra festival is famous worldwide.",
+      "image": "puri.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He offered prayers and then spoke of a long journey to the 'Bridge of Rama' in the far south.",
+          "leads_to": "rameswaram"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a map of the Pamban bridge and was asking about the cost of coral jewelry.",
+          "leads_to": "rameswaram"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the place where Lord Rama himself worshipped Shiva to atone for his battle.",
+          "leads_to": "rameswaram"
+        },
+        {
+          "source": "Pujari",
+          "text": "He praised Lord Jagannath, and said he was now going to visit the 'City of Victory' founded by Adi Shankaracharya.",
+          "leads_to": "badrinath"
+        },
+        {
+          "source": "Market",
+          "text": "He sold his beach art and bought heavy wool blankets, saying he was going to the 'northern matha' in the Himalayas.",
+          "leads_to": "badrinath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the great philosopher. He has seen the east (Govardhana) and now seeks the north (Jyotir Math).",
+          "leads_to": "badrinath"
+        }
+      ]
+    },
+    {
+      "id": "rameswaram",
+      "name": "Rameswaram, Tamil Nadu",
+      "description": "The island where Lord Rama built a bridge to Lanka. It is home to the Ramanathaswamy Temple, a Jyotirlinga.",
+      "image": "rameswaram.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He said his pilgrimage was almost complete, but he must visit the 'oldest living city' to bathe in the Ganga at sunrise.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a silk scarf and said he would offer it at the Kashi Vishwanath temple.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the city of Shiva, where the Manikarnika Ghat burns with eternal fire.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Pujari",
+          "text": "He praised Lord Rama, and said he now must see the 'Great Temple' of the Chola kings, a marvel of architecture.",
+          "leads_to": "thanjavur"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a bus to the 'Big Temple', the one dedicated to Brihadeeswarar.",
+          "leads_to": "thanjavur"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the southern capital of the great Cholas, a testament to Shiva's glory in stone.",
+          "leads_to": "thanjavur"
+        }
+      ]
+    },
+    {
+      "id": "varanasi",
+      "name": "Varanasi, Uttar Pradesh",
+      "description": "The 'City of Light,' Kashi. One of the oldest continuously inhabited cities in the world, sacred to Lord Shiva.",
+      "image": "varanasi.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He paid respects at the Vishalakshi temple, then said he was going to the 'City of Priests' to perform rites for his ancestors.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Market",
+          "text": "He bought packets of 'pind' and was asking for a train ticket to Bihar.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves one Shakti Peetha (Vishalakshi) and seeks another, near the Vishnupad temple.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Pujari",
+          "text": "He visited Kashi Vishwanath, and said he now seeks the Mahakaleshwar Jyotirlinga, the one that faces south.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Shipra river and the 'city of temples' in Madhya Pradesh.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the path of the Sapta Puri. After Kashi, he seeks Avantika.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Pujari",
+          "text": "He mentioned he represents 'Venus' and is now seeking the abode of 'Saturn's' saint.",
+          "leads_to": "shirdi"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a simple cloth bag and some fruit, saying he was going to see a great saint in Maharashtra.",
+          "leads_to": "shirdi"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the planets. After Shukra (Venus), he seeks Shani (Saturn), embodied by the Fakir of Shirdi.",
+          "leads_to": "shirdi"
+        }
+      ]
+    },
+    {
+      "id": "dwarka",
+      "name": "Dwarka, Gujarat",
+      "description": "The ancient kingdom of Lord Krishna, one of the Char Dham, located on the western coast.",
+      "image": "dwarka.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He paid his respects to Lord Krishna, then said he must visit the 'other' great western Jyotirlinga, the one resurrected from the sea.",
+          "leads_to": "somnath"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the birthplace of Krishna, much further north, on the banks of the Yamuna.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the Lord of Seven Hills, a form of Vishnu, but in the far south.",
+          "leads_to": "tirupati"
+        },
+        {
+          "source": "Pujari",
+          "text": "He was talking about Krishna's kingdom, but said he must now see the battlefield where Krishna gave his great sermon.",
+          "leads_to": "kurukshetra"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a small metal chariot and was asking for a bus to Haryana.",
+          "leads_to": "kurukshetra"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has seen the King, now he seeks the King's wisdom on the field of Dharma.",
+          "leads_to": "kurukshetra"
+        },
+        {
+          "source": "Pujari",
+          "text": "He prayed at the Dwarkadhish temple and said he was now going to the 'eastern matha' established by Shankaracharya.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Market",
+          "text": "He sold a Gujarati mirror-work cloth and bought a map of Odisha, asking about the Govardhana matha.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the philosopher. He has seen the west (Sharada) and now seeks the east (Govardhana).",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Pujari",
+          "text": "He finished his pilgrimage of the Sapta Puri, saying this was the last stop. But he said he must now visit the 'Goddess at the end of India'.",
+          "leads_to": "kanyakumari"
+        },
+        {
+          "source": "Market",
+          "text": "He asked for a train ticket to the 'southernmost tip' of the country.",
+          "leads_to": "kanyakumari"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has completed the seven cities. Now he seeks the Virgin Goddess who waits where the three seas meet.",
+          "leads_to": "kanyakumari"
+        }
+      ]
+    },
+    {
+      "id": "kanyakumari",
+      "name": "Kanyakumari, Tamil Nadu",
+      "description": "The southern-most tip of India, where three oceans meet. Home to the temple of the virgin goddess.",
+      "image": "kanyakumari.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He prayed to the Goddess and asked for directions to the great temple of the fish-eyed Goddess in the ancient city of Madurai.",
+          "leads_to": "madurai"
+        },
+        {
+          "source": "Market",
+          "text": "He was looking for a guide to take him to the 'seat of learning' established by Adi Shankaracharya in the forests of Karnataka.",
+          "leads_to": "sringeri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the 'other end' of India, the cave of the Goddess in the mountains of the far north.",
+          "leads_to": "vaishno_devi"
+        }
+      ]
+    },
+    {
+      "id": "badrinath",
+      "name": "Badrinath, Uttarakhand",
+      "description": "One of the Char Dham, nestled in the Himalayas. This temple is dedicated to Lord Vishnu.",
+      "image": "badrinath.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He paid respects to Lord Vishnu, but said he must now visit the abode of Shiva, the refuge of the Pandavas.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Market",
+          "text": "He hired a mule, saying he was going to the 'other' dham, the Jyotirlinga, the one higher up.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the Lord of Beasts, where the Pandavas found their final solace.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Pujari",
+          "text": "He said his pilgrimage to the mathas was almost complete. He must now travel to the place of the philosopher's *samadhi*.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a small plaque of Adi Shankaracharya and said he was going to his final resting place, just behind the great temple.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has visited the four seats of knowledge. Now he seeks the place where the knower himself merged with the absolute.",
+          "leads_to": "kedarnath"
+        }
+      ]
+    },
+    {
+      "id": "kedarnath",
+      "name": "Kedarnath, Uttarakhand",
+      "description": "One of the 12 Jyotirlingas, a Himalayan abode of Lord Shiva, accessible only by a long trek.",
+      "image": "kedarnath.jpg",
+      "clues": []
+    },
+    {
+      "id": "gangotri",
+      "name": "Gangotri, Uttarakhand",
+      "description": "The origin of the Ganges river, one of the Chota Char Dham, and home to a sacred temple for the Goddess Ganga.",
+      "image": "gangotri.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He praised the Goddess Ganga, but said he must now go to where the Pandavas began their final ascent to heaven.",
+          "leads_to": "badrinath"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the route to the 'Vishnu' temple in the Chota Char Dham.",
+          "leads_to": "badrinath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has seen the river's birth. Now he seeks the place where Nar-Narayana meditate.",
+          "leads_to": "badrinath"
+        }
+      ]
+    },
+    {
+      "id": "yamunotri",
+      "name": "Yamunotri, Uttarakhand",
+      "description": "The source of the Yamuna river, the westernmost shrine in the Chota Char Dham pilgrimage.",
+      "image": "yamunotri.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He has honored the sister, now he seeks the mother. He is going to the source of the Ganga.",
+          "leads_to": "gangotri"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a small canister for 'Ganga jal' and said he was going to the source itself.",
+          "leads_to": "gangotri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the sacred rivers. He leaves the daughter of the Sun and seeks the daughter of the mountains.",
+          "leads_to": "gangotri"
+        }
+      ]
+    },
+    {
+      "id": "vaishno_devi",
+      "name": "Vaishno Devi, Jammu & Kashmir",
+      "description": "A holy cave shrine dedicated to the Goddess Mahalakshmi, nestled in the Trikuta Mountains.",
+      "image": "vaishno_devi.jpg",
+      "clues": []
+    },
+    {
+      "id": "amarnath",
+      "name": "Amarnath, Jammu & Kashmir",
+      "description": "A high-altitude cave famous for the natural ice lingam of Lord Shiva that forms in summer.",
+      "image": "amarnath.jpg",
+      "clues": []
+    },
+    {
+      "id": "kurukshetra",
+      "name": "Kurukshetra, Haryana",
+      "description": "The sacred battlefield where Lord Krishna delivered the sermon of the Bhagavad Gita.",
+      "image": "kurukshetra.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He reflected on the Great War, and said he now must go where the Pandavas went to cleanse their sins, the 'Gateway to God'.",
+          "leads_to": "haridwar"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about Har Ki Pauri and the evening Ganga Aarti.",
+          "leads_to": "haridwar"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the field of action (Karma) and seeks the place of purification (Moksha).",
+          "leads_to": "haridwar"
+        },
+        {
+          "source": "Pujari",
+          "text": "He praised Krishna's wisdom, and said he must now visit the 'Lord of the Universe' in the east.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Market",
+          "text": "He was looking for a direct train to Odisha, saying he had to see the great Rath Yatra.",
+          "leads_to": "puri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has heard the song of the Lord, now he seeks to see the Lord in his grandest earthly form.",
+          "leads_to": "puri"
+        }
+      ]
+    },
+    {
+      "id": "mathura",
+      "name": "Mathura, Uttar Pradesh",
+      "description": "The birthplace of Lord Krishna, one of the seven sacred cities (Sapta Puri).",
+      "image": "mathura.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He celebrated Krishna, but then said he must pay respects to The Creator, the god who is rarely worshipped.",
+          "leads_to": "pushkar"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a ticket for a bus to Rajasthan. He kept asking for the 'Holy Lake' town.",
+          "leads_to": "pushkar"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the one and only temple of Lord Brahma, the consort of the very Goddess whose Veena he stole!",
+          "leads_to": "pushkar"
+        },
+        {
+          "source": "Pujari",
+          "text": "He celebrated Krishna's birth, and now wants to see the forest where he played as a child.",
+          "leads_to": "vrindavan"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a peacock feather and a flute, and asked for a rickshaw to the 'Banke Bihari' temple.",
+          "leads_to": "vrindavan"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the birthplace and seeks the 'lila-bhoomi' (land of divine play).",
+          "leads_to": "vrindavan"
+        },
+        {
+          "source": "Pujari",
+          "text": "He said he was on a pilgrimage to the Seven Sacred Cities. After Krishna's birthplace, he seeks the 'Gateway to God'.",
+          "leads_to": "haridwar"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Ganga Aarti and the best way to get to Uttarakhand.",
+          "leads_to": "haridwar"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the Sapta Puri path. After Mathura, he seeks Maya (the ancient name for Haridwar).",
+          "leads_to": "haridwar"
+        },
+        {
+          "source": "Pujari",
+          "text": "He mentioned he represents 'Mercury' and is now seeking the abode of 'Jupiter'.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about 'pind daan' and the Vishnupad temple in Bihar.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the planets. After Budha (Mercury), he seeks Brihaspati (Jupiter), the great teacher, at Gaya.",
+          "leads_to": "gaya"
+        }
+      ]
+    },
+    {
+      "id": "vrindavan",
+      "name": "Vrindavan, Uttar Pradesh",
+      "description": "The town where Lord Krishna spent his childhood. It is famous for its thousands of temples.",
+      "image": "vrindavan.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He enjoyed the 'lila' here, but said he must now see the great kingdom Krishna built by the western sea.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Market",
+          "text": "He sold his flute and bought a map of Gujarat, asking about the 'sunken city'.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has seen the child, now he seeks the King.",
+          "leads_to": "dwarka"
+        }
+      ]
+    },
+    {
+      "id": "ayodhya",
+      "name": "Ayodhya, Uttar Pradesh",
+      "description": "The birthplace of Lord Rama, a Sapta Puri, and a site of immense significance.",
+      "image": "ayodhya.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He paid respects to Lord Rama, and said he must now go where Rama's father, Dasharatha, had his rites performed.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a train to Bihar, to the city famous for 'pind daan'.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the Ramayana. He leaves the birth-city to honor the father in the city of ancestors.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Pujari",
+          "text": "He is on a pilgrimage of the Seven Sacred Cities. After Ayodhya, he seeks the birthplace of Krishna.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for the next train to the 'janmabhoomi' of Lord Krishna.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the city of the Treta Yuga king and seeks the city of the Dvapara Yuga king.",
+          "leads_to": "mathura"
+        }
+      ]
+    },
+    {
+      "id": "kamakhya",
+      "name": "Kamakhya, Assam",
+      "description": "A powerful Shakti Peetha in Guwahati, dedicated to the Goddess Kamakhya, known for tantric practices.",
+      "image": "kamakhya.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "After his rites, he spoke of a different kind of learning. He wants to find the 'southern seat' of Adi Shankaracharya.",
+          "leads_to": "sringeri"
+        },
+        {
+          "source": "Market",
+          "text": "He was trying to sell an Assamese silk scarf, saying he needed money to travel south to Karnataka.",
+          "leads_to": "sringeri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the peetham dedicated to Goddess Sharada, the mother of knowledge, in the western ghats.",
+          "leads_to": "sringeri"
+        },
+        {
+          "source": "Pujari",
+          "text": "He worshipped the Goddess, but said he must now go to the city of ancestors, to the Vishnupad temple.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a train from Guwahati to Bihar, specifically to Gaya.",
+          "leads_to": "gaya"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the yoni-peetha and seeks the footprint of Vishnu.",
+          "leads_to": "gaya"
+        }
+      ]
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata, West Bengal",
+      "description": "Home to the famous Kalighat and Dakshineswar Kali Temples, a major center of Shakti worship.",
+      "image": "kolkata.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He was fascinated by the Dakshineswar Kali temple, but kept asking about an 'even more powerful' Shakti Peetha in the east, one associated with tantra.",
+          "leads_to": "kamakhya"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a map of the Brahmaputra river and was asking about travel to Assam.",
+          "leads_to": "kamakhya"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the place where the Goddess's yoni fell to earth.",
+          "leads_to": "kamakhya"
+        },
+        {
+          "source": "Pujari",
+          "text": "He prayed at Kalighat, and said he now must visit the place that is both a Jyotirlinga and a Shakti Peetha.",
+          "leads_to": "baidyanath"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a train to Deoghar, in Jharkhand.",
+          "leads_to": "baidyanath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He seeks the 'Doctor' Lord, where the heart of Sati fell.",
+          "leads_to": "baidyanath"
+        }
+      ]
+    },
+    {
+      "id": "gaya",
+      "name": "Gaya, Bihar",
+      "description": "A sacred city for Pind Daan (ancestral rites) and home to the Vishnupad Temple.",
+      "image": "gaya.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He performed his rites, and then said he must go to the forest where Lord Rama spent his exile, in Maharashtra.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about Panchavati and the source of the Godavari river.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has honored the father, now he follows the son's path to Panchavati.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Pujari",
+          "text": "He visited the Vishnupad temple, and said he must now see the 'City of Light' on the banks of the Ganga.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a water pot, saying he intended to fill it with Ganga water in Kashi.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the city of ancestors and seeks the city of liberation.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Pujari",
+          "text": "He mentioned he represents 'Jupiter' and is now seeking the abode of 'Venus'.",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the ghats of Kashi, and the temple to Shukreshwar (Venus).",
+          "leads_to": "varanasi"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the planets. After Brihaspati (Jupiter), he seeks Shukra (Venus) in the city of Shiva.",
+          "leads_to": "varanasi"
+        }
+      ]
+    },
+    {
+      "id": "konark",
+      "name": "Konark, Odisha",
+      "description": "Site of the colossal Sun Temple, a 13th-century marvel shaped like a giant chariot.",
+      "image": "konark.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He praised the Sun God, but said he must now visit the abode of the 'Moon God', the first Jyotirlinga.",
+          "leads_to": "somnath"
+        },
+        {
+          "source": "Market",
+          "text": "He sold a stone carving of the Konark wheel and bought a map of the Gujarat coastline.",
+          "leads_to": "somnath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the planets. He leaves Surya (Sun) and seeks Chandra (Moon).",
+          "leads_to": "somnath"
+        }
+      ]
+    },
+    {
+      "id": "baidyanath",
+      "name": "Baidyanath, Jharkhand",
+      "description": "Also known as Deoghar, this site is both a Jyotirlinga and a Shakti Peetha.",
+      "image": "baidyanath.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He worshipped the 'Vaidya' (Doctor) Lord, and said he now must go to the high Himalayas, to the Lord of Kedarkhand.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Market",
+          "text": "He was selling his spare belongings to buy heavy wool coats for a trip to the 'high altitude' Jyotirlinga.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the forest Jyotirlinga and seeks the mountain Jyotirlinga.",
+          "leads_to": "kedarnath"
+        },
+        {
+          "source": "Pujari",
+          "text": "He visited the temple, and said he must now visit the 'most powerful' Shakti Peetha in the east, in Assam.",
+          "leads_to": "kamakhya"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Kamakhya temple and the best way to get to Guwahati.",
+          "leads_to": "kamakhya"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the heart-peetha and seeks the yoni-peetha.",
+          "leads_to": "kamakhya"
+        }
+      ]
+    },
+    {
+      "id": "shirdi",
+      "name": "Shirdi, Maharashtra",
+      "description": "The home of the 20th-century saint Sai Baba, a major pilgrimage site for people of all faiths.",
+      "image": "shirdi.jpg",
+      "clues": []
+    },
+    {
+      "id": "somnath",
+      "name": "Somnath, Gujarat",
+      "description": "The 'first' of the 12 Jyotirlingas, a majestic temple on the western coast, famously rebuilt many times.",
+      "image": "somnath.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He worshipped Lord Shiva, then said he must go to the Godavari river, to the Trimbakeshwar Jyotirlinga.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a bus to Nashik, mentioning he was visiting all the Jyotirlingas in Maharashtra.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the Jyotirlinga of the coast and seeks the Jyotirlinga at the river's source.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Pujari",
+          "text": "He mentioned he represents the 'Moon' and is now seeking the abode of 'Mars'.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Mangalnath temple in Madhya Pradesh.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the planets. After Chandra (Moon), he seeks Mangala (Mars) in the city of Mahakal.",
+          "leads_to": "ujjain"
+        }
+      ]
+    },
+    {
+      "id": "nashik",
+      "name": "Nashik, Maharashtra",
+      "description": "Site of the Trimbakeshwar Jyotirlinga and one of the four locations for the Kumbh Mela.",
+      "image": "nashik.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He visited Trimbakeshwar, and said he now must go to the 'south-facing' Jyotirlinga in Ujjain.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Mahakaleshwar temple and the best train to Madhya Pradesh.",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the Jyotirlinga of the three-eyed lord and seeks the Lord of Time (Mahakal).",
+          "leads_to": "ujjain"
+        },
+        {
+          "source": "Pujari",
+          "text": "He spent time in Panchavati, and said he must now go to the place where Rama worshipped Shiva, the bridge to Lanka.",
+          "leads_to": "rameswaram"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a map of Tamil Nadu, asking about the Pamban bridge.",
+          "leads_to": "rameswaram"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has seen where the exile was spent, now he seeks where the war was won.",
+          "leads_to": "rameswaram"
+        },
+        {
+          "source": "Pujari",
+          "text": "He prayed at Trimbakeshwar, and said he must now visit the Lord of Pandhari, Vithoba.",
+          "leads_to": "pandharpur"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a bus to Pandharpur, saying he wanted to see the 'brick' temple.",
+          "leads_to": "pandharpur"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the abode of Shiva and seeks the form of Krishna who waits for his devotee.",
+          "leads_to": "pandharpur"
+        }
+      ]
+    },
+    {
+      "id": "ujjain",
+      "name": "Ujjain, Madhya Pradesh",
+      "description": "Home to the Mahakaleshwar Jyotirlinga, where the deity is 'south-facing.' Also a Kumbh Mela site.",
+      "image": "ujjain.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He worshipped Mahakaleshwar, and said he now must visit the 'Doctor Lord' Jyotirlinga in Jharkhand.",
+          "leads_to": "baidyanath"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for train routes to Deoghar.",
+          "leads_to": "baidyanath"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the Lord of Time and seeks the Lord of Healing.",
+          "leads_to": "baidyanath"
+        },
+        {
+          "source": "Pujari",
+          "text": "He visited the Chintaman Ganesh temple, and said he now seeks the Jyotirlinga at the source of the Godavari.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about Trimbakeshwar and the Kumbh Mela site in Maharashtra.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the son (Ganesha) and seeks the father (Shiva) at his Trimbak abode.",
+          "leads_to": "nashik"
+        },
+        {
+          "source": "Pujari",
+          "text": "He is on the Sapta Puri path. After Avantika (Ujjain), he seeks the kingdom of Lord Krishna by the sea.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Dwarkadhish temple in Gujarat.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the city of Mahakal and seeks the city of Krishna.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Pujari",
+          "text": "He mentioned he represents 'Mars' and is now seeking the abode of 'Mercury'.",
+          "leads_to": "mathura"
+        },
+        {
+          "source":"Market",
+          "text": "He was asking about Krishna's birthplace, the city on the Yamuna.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the planets. After Mangala (Mars), he seeks Budha (Mercury), embodied in the clever Lord Krishna.",
+          "leads_to": "mathura"
+        }
+      ]
+    },
+    {
+      "id": "pushkar",
+      "name": "Pushkar, Rajasthan",
+      "description": "A town clustered around a holy lake, famous for its rare Brahma Temple.",
+      "image": "pushkar.jpg",
+      "clues": []
+    },
+    {
+      "id": "ambaji",
+      "name": "Ambaji, Gujarat",
+      "description": "A major Shakti Peetha, this temple is revered as the original seat of the Goddess Amba.",
+      "image": "ambaji.jpg",
+      "clues": []
+    },
+    {
+      "id": "pandharpur",
+      "name": "Pandharpur, Maharashtra",
+      "description": "The main center of worship for Lord Vithoba (a form of Krishna) and his consort Rakhumai.",
+      "image": "pandharpur.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He prayed to Vithoba, and said he now must go to the 'Lord of the Seven Hills' in the south.",
+          "leads_to": "tirupati"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about Tirumala and the price of 'laddu' prasadam.",
+          "leads_to": "tirupati"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves this form of Vishnu and seeks another, the wealthy Lord Balaji.",
+          "leads_to": "tirupati"
+        }
+      ]
+    },
+    {
+      "id": "tirupati",
+      "name": "Tirupati, Andhra Pradesh",
+      "description": "Home to the world-renowned Tirumala Venkateswara Temple, dedicated to Lord Vishnu.",
+      "image": "tirupati.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He worshipped Lord Balaji, and said he must now visit the 'fish-eyed Goddess' in her ancient city.",
+          "leads_to": "madurai"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a bus to Madurai, to the great Meenakshi temple.",
+          "leads_to": "madurai"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the Lord and seeks his consort, Parvati, in her form as the Pandyan queen.",
+          "leads_to": "madurai"
+        }
+      ]
+    },
+    {
+      "id": "madurai",
+      "name": "Madurai, Tamil Nadu",
+      "description": "An ancient city, home to the magnificent Meenakshi Amman Temple, a masterpiece of Dravidian architecture.",
+      "image": "madurai.jpg",
+      "clues": []
+    },
+    {
+      "id": "sringeri",
+      "name": "Sringeri, Karnataka",
+      "description": "The first of the four mathas (monasteries) established by Adi Shankaracharya, set on the banks of the Tunga River.",
+      "image": "sringeri.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He studied the texts of Goddess Sharada, but seemed more interested in the *leela* of the gods. He spoke of the Blue God's birthplace.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Market",
+          "text": "He bought a flute and a pot of white butter, saying he was going to the banks of the Yamuna where Krishna played.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He has left this place of quiet learning. He seeks the 'twin city' of Vrindavan, the *janmabhoomi*.",
+          "leads_to": "mathura"
+        },
+        {
+          "source": "Pujari",
+          "text": "He praised Shankaracharya, and said he was now visiting all four mathas. He is heading to the 'western matha'.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking about the Sharada Peetham in Gujarat.",
+          "leads_to": "dwarka"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He follows the philosopher. He leaves the south (Sringeri) and seeks the west (Sharada).",
+          "leads_to": "dwarka"
+        }
+      ]
+    },
+    {
+      "id": "guruvayur",
+      "name": "Guruvayur, Kerala",
+      "description": "Site of the famous Guruvayur Temple, dedicated to Lord Krishna in his child form (Guruvayurappan).",
+      "image": "guruvayur.jpg",
+      "clues": [
+        {
+          "source": "Pujari",
+          "text": "He prayed to Guruvayurappan, and mentioned he was following the path of Adi Shankaracharya, who had a vision here. He is going to the first matha he established.",
+          "leads_to": "sringeri"
+        },
+        {
+          "source": "Market",
+          "text": "He was asking for a bus to Karnataka, to the 'Sringeri Sharada Peetham'.",
+          "leads_to": "sringeri"
+        },
+        {
+          "source": "Sadhu",
+          "text": "He leaves the place of the Guru and seeks the place of the Teacher (Shankaracharya).",
+          "leads_to": "sringeri"
+        }
+      ]
+    },
+    {
+      "id": "sabarimala",
+      "name": "Sabarimala, Kerala",
+      "description": "A hill-top temple dedicated to Lord Ayyappa, known for its unique and rigorous pilgrimage.",
+      "image": "sabarimala.jpg",
+      "clues": []
+    },
+    {
+      "id": "chidambaram",
+      "name": "Chidambaram, Tamil Nadu",
+      "description": "The temple of Lord Shiva as Nataraja, the cosmic dancer. One of the Pancha Bhoota Sthalams (representing 'ether').",
+      "image": "chidambaram.jpg",
+      "clues": []
+    },
+    {
+      "id": "thanjavur",
+      "name": "Thanjavur, Tamil Nadu",
+      "description": "Home to the Brihadeeswarar Temple (Big Temple), a UNESCO World Heritage site built by the Cholas.",
+      "image": "thanjavur.jpg",
+      "clues": []
+    },
+    {
+      "id": "srisailam",
+      "name": "Srisailam, Andhra Pradesh",
+      "description": "A unique site that is both one of the 12 Jyotirlingas and one of the 18 Shakti Peethas.",
+      "image": "srisailam.jpg",
+      "clues": []
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "case_001",
+      "title": "The Case of the Stolen Rudraksha",
+      "item": "Aksha-Rudraksha Mukhi",
+      "thief": "Vakran",
+      "description": "A high-priority alert, Detective! A sacred *mukhi* (face) has been stolen from the divine Aksha-Rudraksha at Haridwar. The thief, known only as Vakran, is trying to disrupt the sacred balance. We have 10 days to recover it. Our first lead: Vakran was last seen at Har Ki Pauri.",
+      "start_location": "haridwar",
+      "clue_path": ["haridwar", "puri", "rameswaram", "varanasi"],
+      "travel_options": [
+        "haridwar",
+        "puri",
+        "rameswaram",
+        "varanasi",
+        "dwarka",
+        "kanyakumari",
+        "badrinath",
+        "ayodhya"
+      ]
+    },
+    {
+      "case_id": "case_002",
+      "title": "The Case of the Missing Veena",
+      "item": "Saraswati's Celestial Veena",
+      "thief": "Vakran",
+      "description": "Dharma-Anveshak, we have a problem. The Celestial Veena, an instrument of pure knowledge, has been stolen from a temple in Kolkata. The music of the spheres is out of tune! Vakran is behind this, and we believe he is on a twisted pilgrimage related to the arts and creation. You have 10 days. Find that Veena!",
+      "start_location": "kolkata",
+      "clue_path": ["kolkata", "kamakhya", "sringeri", "mathura", "pushkar"],
+      "travel_options": [
+        "kolkata",
+        "kamakhya",
+        "sringeri",
+        "mathura",
+        "pushkar",
+        "varanasi",
+        "gaya",
+        "ayodhya",
+        "kedarnath",
+        "madurai",
+        "tirupati",
+        "dwarka"
+      ]
+    },
+    {
+      "case_id": "case_003",
+      "title": "The Song of the Cowherd",
+      "item": "Krishna's Flute, the 'Vamshi'",
+      "thief": "Vakran",
+      "description": "Vakran has struck again! He's stolen Lord Krishna's divine flute, the Vamshi, from the temple in Mathura. He seems to be tracing the life of the Lord, from his childhood to his kingdom. We must get that flute back before he causes untold mischief!",
+      "start_location": "mathura",
+      "clue_path": ["mathura", "vrindavan", "dwarka", "kurukshetra", "puri"],
+      "travel_options": [
+        "mathura",
+        "vrindavan",
+        "dwarka",
+        "kurukshetra",
+        "puri",
+        "guruvayur",
+        "ayodhya",
+        "tirupati",
+        "pandharpur"
+      ]
+    },
+    {
+      "case_id": "case_004",
+      "title": "The First Jyotirlinga's Light",
+      "item": "The 'Syamantaka' Gem",
+      "thief": "Vakran",
+      "description": "A theft of immense power! Vakran has stolen a gem said to be a piece of the legendary Syamantaka, and he was last seen at Somnath, the first Jyotirlinga. He's on a pilgrimage to Shiva's greatest temples. We must stop him before he misuses its power.",
+      "start_location": "somnath",
+      "clue_path": ["somnath", "nashik", "ujjain", "baidyanath", "kedarnath"],
+      "travel_options": [
+        "somnath",
+        "nashik",
+        "ujjain",
+        "baidyanath",
+        "kedarnath",
+        "varanasi",
+        "rameswaram",
+        "srisailam",
+        "amarnath"
+      ]
+    },
+    {
+      "case_id": "case_005",
+      "title": "Rama's Righteous Path",
+      "item": "Lord Rama's Golden Bow",
+      "thief": "Vakran",
+      "description": "Unthinkable! A replica of Lord Rama's golden bow, 'Kodanda', has been stolen from Ayodhya. Vakran is on the move, and his path seems to follow the Ramayana, from Rama's birth to his exile and his victory. We must walk the path of Dharma to catch him.",
+      "start_location": "ayodhya",
+      "clue_path": ["ayodhya", "gaya", "nashik", "rameswaram", "thanjavur"],
+      "travel_options": [
+        "ayodhya",
+        "gaya",
+        "nashik",
+        "rameswaram",
+        "thanjavur",
+        "varanasi",
+        "mathura",
+        "chidambaram",
+        "kurukshetra"
+      ]
+    },
+    {
+      "case_id": "case_006",
+      "title": "The Goddess's Eastern Trail",
+      "item": "Sati's Anklet",
+      "thief": "Vakran",
+      "description": "Vakran has stolen a sacred anklet from the Kalighat temple in Kolkata, a powerful Shakti Peetha. He is now tracing a path of the Goddess, from one of her forms to the next, across Eastern India. This is dangerous, Detective. The energy is volatile.",
+      "start_location": "kolkata",
+      "clue_path": ["kolkata", "baidyanath", "kamakhya", "gaya", "varanasi"],
+      "travel_options": [
+        "kolkata",
+        "baidyanath",
+        "kamakhya",
+        "gaya",
+        "varanasi",
+        "vaishno_devi",
+        "ambaji",
+        "kanyakumari",
+        "madurai"
+      ]
+    },
+    {
+      "case_id": "case_007",
+      "title": "The Elephant-Headed Lord's Quest",
+      "item": "Ganesha's Golden Modak",
+      "thief": "Vakran",
+      "description": "This is... mischievous. Vakran stole the ceremonial Golden Modak from the Chintaman Ganesh temple in Ujjain. He seems to be on a strange path, visiting temples with strong connections to Lord Ganesha, even if they aren't his primary temples. Track him down!",
+      "start_location": "ujjain",
+      "clue_path": ["ujjain", "nashik", "pandharpur", "tirupati", "madurai"],
+      "travel_options": [
+        "ujjain",
+        "nashik",
+        "pandharpur",
+        "tirupati",
+        "madurai",
+        "shirdi",
+        "guruvayur",
+        "thanjavur",
+        "sabarimala"
+      ]
+    },
+    {
+      "case_id": "case_008",
+      "title": "[HARD] The Pandava's Ascent",
+      "item": "Yudhisthira's Spear",
+      "thief": "Vakran",
+      "description": "A relic of the Mahabharata is gone! Vakran stole a spear from Kurukshetra, and his path is cryptic. He is following the final journey of the Pandavas, their ascent to the Himalayas. This is a 6-stop case, Detective. The clues will be subtle. Be careful.",
+      "start_location": "kurukshetra",
+      "clue_path": ["kurukshetra", "haridwar", "yamunotri", "gangotri", "badrinath", "kedarnath"],
+      "travel_options": [
+        "kurukshetra",
+        "haridwar",
+        "yamunotri",
+        "gangotri",
+        "badrinath",
+        "kedarnath",
+        "amarnath",
+        "vaishno_devi",
+        "ayodhya",
+        "varanasi",
+        "mathura"
+      ]
+    },
+    {
+      "case_id": "case_009",
+      "title": "[HARD] The Philosopher's Journey",
+      "item": "Shankaracharya's 'Danda' (Staff)",
+      "thief": "Vakran",
+      "description": "Vakran has stolen a staff of Adi Shankaracharya from Guruvayur. He is tracing the footsteps of the great philosopher, visiting the four great 'mathas' (monasteries) he established across India, and ending at his final resting place. This 6-stop path requires knowledge of history.",
+      "start_location": "guruvayur",
+      "clue_path": ["guruvayur", "sringeri", "dwarka", "puri", "badrinath", "kedarnath"],
+      "travel_options": [
+        "guruvayur",
+        "sringeri",
+        "dwarka",
+        "puri",
+        "badrinath",
+        "kedarnath",
+        "varanasi",
+        "nashik",
+        "rameswaram",
+        "kanyakumari",
+        "kolkata"
+      ]
+    },
+    {
+      "case_id": "case_010",
+      "title": "[HARD] The River Mother's Flow",
+      "item": "A Vial of 'Amrita' (Nectar)",
+      "thief": "Vakran",
+      "description": "Vakran stole a vial of sacred water from the Kumbh Mela site at Yamunotri. He's on a 7-stop pilgrimage, following the path of India's most sacred rivers. The clues will be cryptic, referring to the rivers themselves, not just the cities. This is one of our hardest cases.",
+      "start_location": "yamunotri",
+      "clue_path": ["yamunotri", "gangotri", "haridwar", "nashik", "ujjain", "varanasi", "kamakhya"],
+      "travel_options": [
+        "yamunotri",
+        "gangotri",
+        "haridwar",
+        "nashik",
+        "ujjain",
+        "varanasi",
+        "kamakhya",
+        "kurukshetra",
+        "ayodhya",
+        "gaya",
+        "kolkata"
+      ]
+    },
+    {
+      "case_id": "case_011",
+      "title": "[HARD] The Seven Holy Cities",
+      "item": "The 'Sapta Puri' Amulet",
+      "thief": "Vakran",
+      "description": "The sacred 'Sapta Puri' amulet, which grants blessings from all seven holy cities, has been stolen from Ayodhya. Vakran is now visiting ALL of them. This 7-stop case is difficult because all the travel options will seem plausible. You must follow the exact path he is taking!",
+      "start_location": "ayodhya",
+      "clue_path": ["ayodhya", "mathura", "haridwar", "varanasi", "ujjain", "dwarka", "kanyakumari"],
+      "travel_options": [
+        "ayodhya",
+        "mathura",
+        "haridwar",
+        "varanasi",
+        "ujjain",
+        "dwarka",
+        "kanyakumari",
+        "badrinath",
+        "puri",
+        "rameswaram"
+      ]
+    },
+    {
+      "case_id": "case_012",
+      "title": "[HARD] The Cosmic Influence",
+      "item": "The 'Navagraha' Chart",
+      "thief": "Vakran",
+      "description": "Our most difficult case. Vakran stole an ancient 'Navagraha' (Nine Planets) chart from the Konark Sun Temple. He is on a 7-stop journey, visiting temples associated with the celestial bodies, one by one. The clues will be extremely cryptic, referring to the planets (Sun, Moon, Mars, etc.) not the cities.",
+      "start_location": "konark",
+      "clue_path": ["konark", "somnath", "ujjain", "mathura", "gaya", "varanasi", "shirdi"],
+      "travel_options": [
+        "konark",
+        "somnath",
+        "ujjain",
+        "mathura",
+        "gaya",
+        "varanasi",
+        "shirdi",
+        "thanjavur",
+        "srisailam",
+        "baidyanath",
+        "chidambaram",
+        "pushkar"
+      ]
+    }
+  ]
+}

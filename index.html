@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dharma Detective</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="case-selection">
+        <h2>Select a Case:</h2>
+        
+        <div id="badge-display">
+            Rank: <span id="badge-name"></span>
+        </div>
+
+        <button id="how-to-play-btn" onclick="showInstructions()">How to Play</button>
+        <div id="case-list">
+            </div>
+    </div>
+
+    <div id="how-to-play-modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <button class="modal-close-btn" onclick="hideInstructions()">×</button>
+            <h2>How to Play</h2>
+            <p>Welcome, Dharma-Anveshak! Your mission is to track the thief Vakran across India and recover the stolen artifact.</p>
+            <ul>
+                <li><strong>1. Get Clues:</strong> At each location, click "Talk to the Pujari," "Visit the Market," or "Consult a Sadhu" to gather clues about Vakran's next destination.</li>
+                <li><strong>2. Deduce:</strong> Read the clues carefully. They are riddles that point to a new city, temple, or historical site.</li>
+                <li><strong>3. Travel:</strong> Once you've figured it out, select the correct location from the "Travel To:" list.</li>
+                <li><strong>4. Watch the Clock:</strong> Each wrong trip costs you 1 day. You only have 10 days to solve the case!</li>
+            </ul>
+            <p>Good luck, Detective!</p>
+        </div>
+    </div>
+
+    <div id="case-briefing" class="hidden">
+        <h2 id="briefing-title"></h2>
+        <div id="briefing-details">
+            <p><strong>Item:</strong> <span id="briefing-item"></span></p>
+            <p><strong>Suspect:</strong> <span id="briefing-thief"></span></p>
+        </div>
+        <p id="briefing-description"></p>
+        <div id="briefing-actions">
+            <button id="start-case-btn">Start Case</button>
+            <button class="back-btn" onclick="showCaseSelection()">« Back to Cases</button>
+        </div>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <header>
+            <h1>The Dharma Detective</h1>
+            
+            <div id="header-stats">
+                <div id="game-badge-display">
+                    Rank: <span id="game-badge-name"></span>
+                </div>
+                <div id="game-info">
+                    <span id="case-title"></span>
+                    <span id="time-left"></span>
+                </div>
+            </div>
+
+            <button class="back-btn" id="back-to-cases" onclick="showCaseSelection()">« Back to Cases</button>
+        </header>
+
+        <main id="main-content">
+            <div id="location-display">
+                <h2 id="location-name"></h2>
+                <div id="location-image">
+                    </div>
+                <p id="location-description"></p>
+            </div>
+
+            <div id="action-panel">
+                <div id="investigate-options">
+                    <h3>Investigate:</h3>
+                    <button class="action-btn" onclick="handleInvestigate('Pujari')">Talk to the Pujari</button>
+                    <button class="action-btn" onclick="handleInvestigate('Market')">Visit the Market</button>
+                    <button class="action-btn" onclick="handleInvestigate('Sadhu')">Consult a Sadhu</button>
+                </div>
+                
+                <div id="clue-display">
+                    <h3>Clues:</h3>
+                    <ul id="clue-list"></ul>
+                </div>
+
+                <div id="travel-options">
+                    <h3>Travel To:</h3>
+                    </div>
+            </div>
+        </main>
+        
+        <footer>
+            <div id="game-message"></div>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
